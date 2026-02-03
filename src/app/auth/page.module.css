@@ -1,0 +1,140 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, var(--color-cream) 0%, var(--color-parchment) 100%);
+    padding: var(--spacing-lg);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xl);
+    width: 100%;
+    max-width: 420px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    text-decoration: none;
+}
+
+.logoIcon {
+    font-size: 2rem;
+}
+
+.logoText {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.card {
+    background: var(--color-cream);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-2xl);
+    width: 100%;
+}
+
+.title {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    text-align: center;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-ink);
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--color-ink-lighter);
+    margin-bottom: var(--spacing-xl);
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.field label {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--color-ink);
+}
+
+.field input {
+    width: 100%;
+    padding: var(--spacing-md);
+    font-size: 1rem;
+}
+
+.error {
+    color: var(--color-error);
+    font-size: 0.9rem;
+    text-align: center;
+    padding: var(--spacing-sm);
+    background: rgba(155, 44, 44, 0.1);
+    border-radius: var(--radius-md);
+}
+
+.submitBtn {
+    width: 100%;
+    margin-top: var(--spacing-sm);
+}
+
+.spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.toggle {
+    text-align: center;
+    margin-top: var(--spacing-lg);
+    color: var(--color-ink-lighter);
+}
+
+.toggleBtn {
+    color: var(--color-accent);
+    font-weight: 600;
+    margin-left: var(--spacing-xs);
+    cursor: pointer;
+}
+
+.toggleBtn:hover {
+    color: var(--color-accent-light);
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: var(--spacing-lg);
+    }
+
+    .title {
+        font-size: 1.5rem;
+    }
+}
